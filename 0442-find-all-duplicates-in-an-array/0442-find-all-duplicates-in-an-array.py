@@ -1,10 +1,15 @@
 class Solution:
     def findDuplicates(self, nums: List[int]) -> List[int]:
-        nums.sort()
         n = len(nums)
         res = []
-        for i in range(1, n):
-            if nums[i] == nums[i - 1]:
-                res.append(nums[i])
+        
+        for i in range(n):
+            nextidx = abs(nums[i]) - 1
+
+            if nums[nextidx] > 0:
+                nums[nextidx] = -nums[nextidx]
+            else:
+                res.append(abs(nums[i]))
 
         return res
+
