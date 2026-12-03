@@ -1,6 +1,8 @@
 class Solution:
     def findDuplicate(self, nums: List[int]) -> int:
         # tortoise method of cycle detection in linked list
+        # here we can assume this array as linkedlist. 
+
         slow = nums[0]
         fast = nums[0]
 
@@ -11,7 +13,8 @@ class Solution:
             if slow == fast:
                 break
 
-        fast = nums[0]
+        slow = nums[0]
+
         while slow != fast:
             slow = nums[slow]
             fast = nums[fast]
