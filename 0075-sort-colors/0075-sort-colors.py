@@ -4,8 +4,8 @@ class Solution:
         Do not return anything, modify nums in-place instead.
         """
         l = 0
-        m = 0
         h = len(nums) - 1
+        m = 0
 
         while m <= h:
             if nums[m] == 0:
@@ -15,9 +15,7 @@ class Solution:
 
             elif nums[m] == 1:
                 m += 1
-
             else:
                 nums[m], nums[h] = nums[h], nums[m]
                 h -= 1
-
-        
+            
