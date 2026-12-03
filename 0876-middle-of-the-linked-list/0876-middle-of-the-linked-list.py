@@ -7,6 +7,7 @@ class Solution:
     def middleNode(self, head: Optional[ListNode]) -> Optional[ListNode]:
         if head is None or head.next is None:
             return head
+
         slow = head
         fast = head
 
@@ -14,9 +15,8 @@ class Solution:
             slow = slow.next
             fast = fast.next.next
 
+            
             if fast is None:
                 break
 
         return slow
-
-        
