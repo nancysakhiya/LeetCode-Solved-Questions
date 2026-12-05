@@ -4,38 +4,51 @@
 #         self.val = val
 #         self.next = next
 class Solution:
-    def findnthNode(self, temp, k):
-        cnt = 1
-        while temp is not None:
-            if cnt == k:
-                return temp
-            cnt += 1
-            temp = temp.next
+    def reverse(self, head):
+        if head is None or head.next is None:
+            return head
 
-        return temp
+        newhead = self.reverse(head.next)
+
+        front = head.next
+        front.next = head
+        head.next = None
+
+        return newhead
+
+    def rotateRight(self, head: Optional[ListNode], k: int) -> Optional[ListNode]:
+        if head is None or head.next is None:
+            return head
+
+        n = 0
+        curr = head
+        while curr is not None:
+            n += 1
+            curr = curr.next
+
+        k = k % n
+        if k == 0:
+            return head
+
+        # first reverse entire list
+        head = self.reverse(head)
+
+        # first k node
+        firsttail = head
+        for i in range(k - 1):
+            firsttail = firsttail.next
+
+        # second head
+        secondhead = firsttail.next
+        firsttail.next = None
+
+        # traverse both parts
+        firsthead = self.reverse(head)
+        secondhead = self.reverse(secondhead)
+
+        # combine them
+        head.next = secondhead
+
+        return firsthead
 
         
-    def rotateRight(self, head: Optional[ListNode], k: int) -> Optional[ListNode]:
-        if head is None or k == 0:
-            return head
-        lenn = 1
-        tail = head
-
-        while tail.next is not None:
-            tail = tail.next
-            lenn += 1
-            
-
-        if k % lenn == 0:
-            return head
-
-        k = k % lenn
-
-        tail.next = head
-
-        newLastNode = self.findnthNode(head, lenn - k)
-
-        head = newLastNode.next
-        newLastNode.next = None
-
-        return head
