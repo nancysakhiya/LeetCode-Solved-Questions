@@ -1,23 +1,19 @@
 class Solution:
     def trap(self, height: List[int]) -> int:
-        l = 0
-        r = len(height) - 1
+        n = len(height)
 
-        if not height:
-            return 0
-        
-        leftMax, rightMax = height[l], height[r]
-        res = 0
+        prefixmax = [0] * n
+        prefixmax[0] = height[0]
+        for i in range(n):
+            prefixmax[i] = max(prefixmax[i - 1], height[i])
 
-        while l < r:
-            if leftMax < rightMax:
-                l += 1
-                leftMax = max(leftMax, height[l])
-                res += leftMax - height[l]
-            else:
-                r -= 1
-                rightMax = max(rightMax, height[r])
-                res += rightMax - height[r]
+        sufixmax = [0] * n
+        sufixmax[n - 1] = height[n - 1]
+        for i in range(n - 2, -1, -1):
+            sufixmax[i] = max(sufixmax[i + 1], height[i])
 
-        return res
-            
+        total = 0
+        for i in range(n):
+            total += min(prefixmax[i], sufixmax[i]) - height[i]
+
+        return total
