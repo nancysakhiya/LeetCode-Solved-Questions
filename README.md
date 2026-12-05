@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0215-kth-largest-element-in-an-array) |
@@ -965,6 +966,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0096-unique-binary-search-trees) |
 | [0168-excel-sheet-column-title](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0204-count-primes) |
 | [0223-rectangle-area](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0223-rectangle-area) |
 | [0231-power-of-two](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0258-add-digits) |
@@ -1414,6 +1416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0204-count-primes) |
 | [0900-reordered-power-of-2](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0900-reordered-power-of-2) |
 | [1534-count-good-triplets](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/1534-count-good-triplets) |
 | [1925-count-square-sum-triples](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/1925-count-square-sum-triples) |
@@ -1669,6 +1672,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0258-add-digits) |
 | [1201-ugly-number-iii](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/1201-ugly-number-iii) |
 | [3768-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/3768-check-if-digits-are-equal-in-string-after-operations-i) |
@@ -1813,4 +1817,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/1201-ugly-number-iii) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
