@@ -15,7 +15,7 @@ class Solution:
                     arr[i + 1] = 'B'
                     cnt += 1
 
-                # then place bucket on the left
+                # if no right then place bucket on the left
                 elif i > 0 and arr[i - 1] == '.':
                     arr[i - 1] = 'B'
                     cnt += 1
