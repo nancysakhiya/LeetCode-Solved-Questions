@@ -13,14 +13,14 @@ class Solution:
         for i in range(b):
             currb = currb.next
 
-        dummy = list2
-        while dummy is not None and dummy.next is not None:
-            dummy = dummy.next
-
         nodeafterb = currb.next
 
+        lastnodeoflist2 = list2
+        while lastnodeoflist2 is not None and lastnodeoflist2.next is not None:
+            lastnodeoflist2 = lastnodeoflist2.next
+
         curra.next = list2
-        dummy.next = nodeafterb
+        lastnodeoflist2.next = nodeafterb
 
         return list1
 
