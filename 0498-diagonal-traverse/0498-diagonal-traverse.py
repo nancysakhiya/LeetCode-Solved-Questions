@@ -1,24 +1,25 @@
 class Solution:
     def findDiagonalOrder(self, mat: List[List[int]]) -> List[int]:
-        if not mat or not mat[0]:
-            return []
+        n = len(mat)
+        m = len(mat[0])
+
+        res = {}
+
+        for i in range(n):
+            for j in range(m):
+                if i + j not in res:
+                    res[i + j] = []
+
+                res[i + j].append(mat[i][j])
+
+        ans = []
+
+        for key in sorted(res):
+            if key % 2 == 0:
+                res[key].reverse()
+
+            for num in res[key]:
+                ans.append(num)
+
+        return ans
         
-        n, m = len(mat), len(mat[0])
-
-        res, intermediate = [], []
-
-        for d in range(n + m - 1):
-            intermediate.clear()
-
-            r, c = 0 if d < m else d - m + 1, d if d < m else m - 1
-            while r < n and c > -1:
-                intermediate.append(mat[r][c])
-                r += 1
-                c -= 1
-
-            if d % 2 == 0:
-                res.extend(intermediate[::-1])
-            else:
-                res.extend(intermediate)
-
-        return res
