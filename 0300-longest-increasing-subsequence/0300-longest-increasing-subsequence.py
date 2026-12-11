@@ -1,10 +1,29 @@
+# Greedy or binary search
+
 class Solution:
+
     def lengthOfLIS(self, nums: List[int]) -> int:
-        lis = [1] * len(nums)
-    
-        for i in range(len(nums) - 1, -1, -1):
-            for j in range(i+1, len(nums)):
-                if nums[i] < nums[j]:
-                    lis[i] = max(lis[i], 1 + lis[j]) 
-            
-        return max(lis)
+        n = len(nums)
+        res = []
+
+        for num in nums:
+            if not res or num > res[-1]:
+                res.append(num)
+
+            else:
+                l = 0
+                h = len(res) - 1
+
+                while l <= h:
+                    mid = (l + h) // 2
+
+                    if res[mid] >= num:
+                        h = mid - 1
+                    else:
+                        l = mid + 1
+
+                res[l] = num
+
+        return len(res)
+
+        
