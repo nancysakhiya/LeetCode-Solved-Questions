@@ -1500,6 +1500,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0706-design-hashmap](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0706-design-hashmap) |
 | [0789-kth-largest-element-in-a-stream](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0789-kth-largest-element-in-a-stream) |
 | [0901-online-stock-span](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0933-number-of-recent-calls) |
 | [1995-finding-pairs-with-a-certain-sum](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/1995-finding-pairs-with-a-certain-sum) |
 ## Tree
 |  |
@@ -1665,6 +1666,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0703-kth-largest-element-in-a-stream](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0789-kth-largest-element-in-a-stream](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0789-kth-largest-element-in-a-stream) |
 | [0901-online-stock-span](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0933-number-of-recent-calls) |
 ## Probability and Statistics
 |  |
 | ------- |
@@ -1707,6 +1709,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0239-sliding-window-maximum) |
 | [0341-flatten-nested-list-iterator](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0341-flatten-nested-list-iterator) |
 | [0649-dota2-senate](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0649-dota2-senate) |
+| [0933-number-of-recent-calls](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0933-number-of-recent-calls) |
 | [2408-number-of-people-aware-of-a-secret](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/2408-number-of-people-aware-of-a-secret) |
 ## Number Theory
 |  |
