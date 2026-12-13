@@ -13,7 +13,8 @@ class Solution:
         if root is None:
             return res
 
-        q = deque([root])
+        q = deque()
+        q.append(root)
 
         while q:
             level = []
@@ -30,5 +31,3 @@ class Solution:
             res.append(level)
 
         return res
-
-
