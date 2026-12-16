@@ -1,20 +1,22 @@
 class Solution:
+    def backtrack(self, i, comb, arr, target, ans):
+        n = len(arr)
+        if i == n or target < 0:
+            return
+        if target == 0:
+            ans.append(comb.copy())
+            return
+
+        comb.append(arr[i])
+        #single take
+        self.backtrack(i, comb, arr, target - arr[i], ans) # multiple take
+        comb.pop() # backtracking
+        self.backtrack(i + 1, comb, arr, target, ans)
+
     def combinationSum(self, candidates: List[int], target: int) -> List[List[int]]:
-        res = []
+        n = len(candidates)
+        ans = []
 
-        def makeCombinations(idx, comb, total):
-            if total == target:
-                res.append(comb[:])
-                return
+        self.backtrack(0, [], candidates, target, ans)
 
-            if total > target or idx >= len(candidates):
-                return
-
-            comb.append(candidates[idx])
-            makeCombinations(idx, comb, total + candidates[idx])
-            comb.pop()
-            makeCombinations(idx+1, comb, total)
-
-            return res
-        
-        return makeCombinations(0, [], 0)
+        return ans
