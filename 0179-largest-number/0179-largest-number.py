@@ -15,5 +15,3 @@ class Solution:
             return '0'
 
         return ''.join(nums)
-
-        
