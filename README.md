@@ -312,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0290-word-pattern) |
+| [0299-bulls-and-cows](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0299-bulls-and-cows) |
 | [0347-top-k-frequent-elements](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -601,6 +602,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0229-majority-element-ii) |
+| [0299-bulls-and-cows](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0299-bulls-and-cows) |
 | [0347-top-k-frequent-elements](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0451-sort-characters-by-frequency) |
@@ -688,6 +690,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0290-word-pattern) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0299-bulls-and-cows](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0299-bulls-and-cows) |
 | [0316-remove-duplicate-letters](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0316-remove-duplicate-letters) |
 | [0344-reverse-string](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/nancysakhiya/LeetCode-Solved-Questions/tree/master/0383-ransom-note) |
